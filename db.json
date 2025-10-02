@@ -1,0 +1,10 @@
+{
+  "recipes": [
+    { "id": 1, "cuisine": "Italian", "name": "Spaghetti Carbonara" },
+    { "id": 2, "cuisine": "Indian", "name": "Butter Chicken" },
+    { "id": 3, "cuisine": "Thai", "name": "Green Curry" },
+    { "id": 4, "cuisine": "Mexican", "name": "Tacos" },
+    { "id": 5, "cuisine": "French", "name": "Croissant" },
+    { "id": 6, "cuisine": "Sri Lankan", "name": "String Hoppers" }
+  ]
+}

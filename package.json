@@ -1,0 +1,12 @@
+{
+  "name": "dynamic-api-filter-recipes-server",
+  "version": "1.0.0",
+  "scripts": {
+    "mock": "node server.js",
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4",
+    "@playwright/test": "^1.45.0"
+  }
+}
